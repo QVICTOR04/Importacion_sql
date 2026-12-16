@@ -21,3 +21,5 @@ try:
 except Exception as e:
     print("Fallo de Conexion!")
 
+tabla_sql = 'nombre_tabla'
+ruta_excel = 'C://'
